@@ -1,0 +1,270 @@
+html{scroll-behavior:smooth;}
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+*{
+    margin: 0;
+    font-family: "Inter", sans-serif;
+}
+
+.Navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #06002C;
+    color: white;
+    padding: 20px;
+}
+
+.menu{
+    display: flex;
+    gap: 50px;
+    list-style-type: none;
+}
+
+.Anshu{
+    color: #75F94C;
+    font-size: 30px;
+}
+.hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero-sec{
+    background-color: #06062C;
+    color: white;
+    padding: 50px;
+}
+
+.hero-title{
+    font-size: 60px;
+}
+
+.hero-title span{
+    color: #75F94C;
+}
+
+.hero-para{
+    font-size: 40px;
+}
+
+.hero-para span{
+    color: #FFC300;
+}
+
+.hero-btn{
+    background-color: #FFC300;
+    height: 50px;
+    width: 250px;
+    font-size: 20px;
+    margin-top: 50px;
+    border-radius: 30px;
+    border: none;
+}
+
+.hero-img{
+    border-radius: 50%;
+    border: 5px solid #75F94C;
+    height: 400px;
+    width: 400px;
+}
+.social-icons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    margin-top: 35px;
+    
+}
+
+.social-icons a{
+    color: #fff;
+    font-size: 35px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.social-icons a:hover{
+    color: #6aff3d;
+    transform: translateY(-8px) scale(1.2);
+}
+.Hero-about{
+    display:flex;
+    padding: 80px;
+    align-items: center;
+    gap: 100px;
+    background-color:white;
+}
+.about-image{
+    border-radius: 50%;
+    border: 5px solid #75F94C;
+    height: 400px;
+    width: 400px;
+}
+.about-para{
+    font-size: 25px;
+    text-align: justify;
+    padding: top 10px;
+}
+.Am{
+    color: #1D154A;
+    padding-top: 50px;
+}
+.Ab-name{
+    color: #D40004;
+    font-weight: 700;
+}
+.body{
+    background-color: #06002C;
+}
+
+.skills{
+    width:100%;
+
+    background:#06042f;
+    padding:60px;
+}
+.heading div{
+    display:flex;
+    align-items:bottom;
+}
+
+.heading h1{
+    color:#6dff45;
+    font-size:55px;
+    margin-bottom:25px;
+}
+
+.heading h1 i{
+    margin-left:10px;
+}
+
+.heading p{
+    color:#fff;
+    font-size:22px;
+    line-height:1.8;
+    margin-bottom:70px;
+}
+
+.skill-box{
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:30%;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+}
+
+.card img{
+    width:110px;
+    height:110px;
+    border:5px solid #6dff45;
+    border-radius:50%;
+    object-fit:cover;
+    margin:0 0 25px;
+    display:block;
+}
+
+.card h2{
+    color:#ffc107;
+    font-size:38px;
+    margin-bottom:25px;
+
+}
+
+.card p{
+    color:#fff;
+    font-size:22px;
+    line-height:1.6;
+}
+.card p {
+    text-align: left;
+}
+
+.education{
+    background-color: #fff;
+}
+.education_exp{
+    display: flex;
+    flex-direction: column;
+    gap: 1.5em;
+    padding: 2em;
+    font-size: x-large;
+}
+.content{
+    display: flex;
+    justify-content: space-between;
+}
+.contact-section{
+    width: 100%;
+    min-height: 320px;
+    background: #09002e;
+    color: #fff;
+    padding: 20px 50px 50px;
+    position: relative;
+}
+
+.contact-container{
+    width: 350px;
+}
+
+.contact-container h2{
+    font-size: 48px;
+    color: #69ff4d;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.contact-item{
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 18px;
+}
+
+.contact-item i{
+    font-size: 20px;
+    color: #fff;
+    margin-top: 2px;
+}
+
+.contact-item span{
+    font-size: 16px;
+    color: #fff;
+    line-height: 1.4;
+}
+
+.copyright{
+    text-align: center;
+    margin-top: 70px;
+    font-size: 16px;
+    color: #fff;
+}
+
+.Navbar{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+z-index:1000;
+box-sizing:border-box;
+}
+.hero-sec{
+padding-top:120px;
+}
+.menu a{
+text-decoration:none;
+color:white;
+transition:.3s;
+}
+.menu a:hover{
+color:#75F94C;
+text-decoration:underline;
+}
